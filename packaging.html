@@ -130,19 +130,24 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offse
 footer{background:var(--ink);color:#CFC8C2;padding:32px 0;font-family:var(--en);font-size:13px;letter-spacing:.06em}
 
 /* packaging page additions */
-.case{display:grid;grid-template-columns:1fr 1.5fr;gap:32px;align-items:center;background:var(--white);border-radius:36px;padding:clamp(22px,4vw,44px);margin-bottom:24px}
+.case{background:var(--white);border-radius:40px;padding:clamp(22px,4vw,48px);margin-bottom:28px}
+.case .txt{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;align-items:end;margin-bottom:clamp(20px,3vw,36px)}
 .case .tag{display:inline-block;background:var(--orange-soft);color:var(--orange-deep);font-weight:900;font-size:13px;padding:4px 14px;border-radius:999px;margin-bottom:10px}
-.case h3{margin:0 0 8px;font-weight:900;font-size:clamp(22px,2.4vw,28px);line-height:1.4}
-.case p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.case h3{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(30px,4.2vw,52px);line-height:1.25}
+.case p{margin:0 0 12px;color:var(--muted);font-size:15.5px}
 .case .pts{padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
 .case .pts li{list-style:none;font-size:13px;font-weight:700;border:2px solid var(--ink);border-radius:999px;padding:2px 12px}
-.shots{display:grid;gap:12px;grid-template-columns:repeat(var(--n,3),1fr)}
-.shots button{all:unset;cursor:zoom-in;border-radius:18px;overflow:hidden;background:#f4efe9;display:block}
+.shots{display:grid;gap:clamp(8px,1.6vw,20px);grid-template-columns:repeat(var(--n,3),1fr)}
+.shots button{all:unset;cursor:zoom-in;border-radius:20px;overflow:hidden;background:#f4efe9;display:block}
 .shots button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.shots img{width:100%;height:100%;object-fit:cover;transition:transform .25s}
-.shots button:hover img{transform:scale(1.04)}
-@media (max-width:820px){.case{grid-template-columns:1fr}}
-@media (max-width:520px){.shots{gap:8px}}
+.shots img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.shots button:hover img{transform:scale(1.03)}
+.case.hero-case{background:var(--orange-soft)}
+.case.hero-case .tag{background:var(--white)}
+.pkg button{background:transparent;overflow:visible}
+.pkg img{border-radius:10px;filter:drop-shadow(0 14px 22px rgba(60,35,10,.22))}
+@media (max-width:820px){.case .txt{grid-template-columns:1fr}}
+
 .v-box::before{content:"";position:absolute;left:50%;top:50%;width:72px;height:72px;transform:translate(-50%,-50%);background:linear-gradient(var(--orange),var(--orange)) center/24px 100% no-repeat,linear-gradient(var(--orange),var(--orange)) center/100% 24px no-repeat;opacity:.95}
 .v-box::after{content:"";position:absolute;left:50%;top:50%;width:24px;height:24px;transform:translate(-50%,-50%);background:#FFC98F;box-shadow:0 0 0 2px var(--white) inset}
 .v-paper{background:linear-gradient(135deg,#d9c7a8 0 33%,#f4efe6 33% 66%,#b9a58a 66%)!important}
@@ -190,33 +195,18 @@ dialog.lb button{position:fixed;top:14px;right:18px;width:44px;height:44px;borde
   <section><div class="in">
     <h2 class="h2"><small>WORKS</small><span>包裝作品</span></h2>
 
-    <article class="case">
-      <div>
-        <span class="tag">味王｜2024</span>
-        <h3>QQ小方干 三口味</h3>
-        <p>麻辣、蒜味、原味三款共用同一套版型，用主色和插畫食材區分口味。在貨架上一眼就能分出口味，三包並排也像同一個系列。</p>
-        <ul class="pts"><li>企劃</li><li>商品攝影</li><li>包裝設計</li><li>系列化</li></ul>
-      </div>
-      <div class="shots" style="--n:3"><button type="button" data-full="img/works/weiwang-packaging/01.jpg" aria-label="放大 味王 QQ小方干 麻辣"><img src="img/works/weiwang-packaging/thumb/01.webp" alt="味王 QQ小方干 麻辣" loading="lazy" decoding="async"></button><button type="button" data-full="img/works/weiwang-packaging/02.jpg" aria-label="放大 味王 QQ小方干 蒜味"><img src="img/works/weiwang-packaging/thumb/02.webp" alt="味王 QQ小方干 蒜味" loading="lazy" decoding="async"></button><button type="button" data-full="img/works/weiwang-packaging/03.jpg" aria-label="放大 味王 QQ小方干 原味"><img src="img/works/weiwang-packaging/thumb/03.webp" alt="味王 QQ小方干 原味" loading="lazy" decoding="async"></button></div>
+    <article class="case hero-case">
+      <div class="txt"><div><span class="tag">味王｜2024</span><h3>QQ小方干 三口味</h3></div><div><p>麻辣、蒜味、原味三款共用同一套版型，用主色和插畫食材區分口味。在貨架上一眼就能分出口味，三包並排也像同一個系列。</p><ul class="pts"><li>企劃</li><li>商品攝影</li><li>包裝設計</li><li>系列化</li></ul></div></div>
+      <div class="shots pkg" style="--n:3"><button type="button" data-full="img/works/weiwang-packaging/crop/01.jpg" aria-label="放大 味王 QQ小方干 麻辣"><img src="img/works/weiwang-packaging/crop/01.jpg" alt="味王 QQ小方干 麻辣" loading="lazy" decoding="async"></button><button type="button" data-full="img/works/weiwang-packaging/crop/02.jpg" aria-label="放大 味王 QQ小方干 蒜味"><img src="img/works/weiwang-packaging/crop/02.jpg" alt="味王 QQ小方干 蒜味" loading="lazy" decoding="async"></button><button type="button" data-full="img/works/weiwang-packaging/crop/03.jpg" aria-label="放大 味王 QQ小方干 原味"><img src="img/works/weiwang-packaging/crop/03.jpg" alt="味王 QQ小方干 原味" loading="lazy" decoding="async"></button></div>
     </article>
 
     <article class="case">
-      <div>
-        <span class="tag">味王｜2024</span>
-        <h3>剝殼菱角</h3>
-        <p>正面主打「臺南產、無添加、免剝殼」，背面放產地故事、成分和營養標示。正反兩面都要排進許多法規資訊，同時保持乾淨好讀。</p>
-        <ul class="pts"><li>包裝設計</li><li>背標資訊排版</li><li>印刷完稿</li></ul>
-      </div>
-      <div class="shots" style="--n:2"><button type="button" data-full="img/works/weiwang-packaging/04.png" aria-label="放大 味王 剝殼菱角 正面"><img src="img/works/weiwang-packaging/thumb/04.webp" alt="味王 剝殼菱角 正面" loading="lazy" decoding="async"></button><button type="button" data-full="img/works/weiwang-packaging/05.png" aria-label="放大 味王 剝殼菱角 背面"><img src="img/works/weiwang-packaging/thumb/05.webp" alt="味王 剝殼菱角 背面" loading="lazy" decoding="async"></button></div>
+      <div class="txt"><div><span class="tag">味王｜2024</span><h3>剝殼菱角</h3></div><div><p>正面主打「臺南產、無添加、免剝殼」，背面放產地故事、成分和營養標示。正反兩面都要排進許多法規資訊，同時保持乾淨好讀。</p><ul class="pts"><li>包裝設計</li><li>背標資訊排版</li><li>印刷完稿</li></ul></div></div>
+      <div class="shots pkg" style="--n:2;max-width:880px;margin:0 auto"><button type="button" data-full="img/works/weiwang-packaging/crop/04.jpg" aria-label="放大 味王 剝殼菱角 正面"><img src="img/works/weiwang-packaging/crop/04.jpg" alt="味王 剝殼菱角 正面" loading="lazy" decoding="async"></button><button type="button" data-full="img/works/weiwang-packaging/crop/05.jpg" aria-label="放大 味王 剝殼菱角 背面"><img src="img/works/weiwang-packaging/crop/05.jpg" alt="味王 剝殼菱角 背面" loading="lazy" decoding="async"></button></div>
     </article>
 
     <article class="case">
-      <div>
-        <span class="tag">IP 聯名</span>
-        <h3>聯名外帶包材・杯身</h3>
-        <p>戰雙帕彌什 × 一風堂的外帶紙碗，以及 Shadowverse 巡迴活動的杯身。角色授權的包材除了好看，還要通過授權方監修。</p>
-        <ul class="pts"><li>授權方監修</li><li>外帶包材</li><li>杯身</li></ul>
-      </div>
+      <div class="txt"><div><span class="tag">IP 聯名</span><h3>聯名外帶包材・杯身</h3></div><div><p>戰雙帕彌什 × 一風堂的外帶紙碗，以及 Shadowverse 巡迴活動的杯身。角色授權的包材除了好看，還要通過授權方監修。</p><ul class="pts"><li>授權方監修</li><li>外帶包材</li><li>杯身</li></ul></div></div>
       <div class="shots" style="--n:3"><button type="button" data-full="img/works/pgr-ippudo/bowl-01.jpg" aria-label="放大 戰雙帕彌什 × 一風堂 外帶紙碗"><img src="img/works/pgr-ippudo/thumb/bowl-01.webp" alt="戰雙帕彌什 × 一風堂 外帶紙碗" loading="lazy" decoding="async"></button><button type="button" data-full="img/works/shadowverse-tour/cup-01.jpg" aria-label="放大 Shadowverse 活動杯身 1"><img src="img/works/shadowverse-tour/thumb/cup-01.webp" alt="Shadowverse 活動杯身 1" loading="lazy" decoding="async"></button><button type="button" data-full="img/works/shadowverse-tour/cup-02.jpg" aria-label="放大 Shadowverse 活動杯身 2"><img src="img/works/shadowverse-tour/thumb/cup-02.webp" alt="Shadowverse 活動杯身 2" loading="lazy" decoding="async"></button></div>
     </article>
   </div></section>
