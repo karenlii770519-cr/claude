@@ -2,7 +2,7 @@ import glob, os, json, re, html
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 P = [
  ('civilization-alliance','文明帝國：同盟時代（2K）','2025','game','上市宣傳 KV、代言人視覺、各版位 Banner','kv-01'),
- ('kuangchuan-chaoszero','卡厄思夢境 × 光泉調味乳飲 活動網站','2026.10','collab','聯名抽獎活動網站設計（電腦版・手機版）：版面設計、虛寶序號說明、發票登錄抽獎、指定品項','cover-01'),
+ ('kuangchuan-chaoszero','卡厄思夢境 × 光泉調味乳飲 限定包裝＋活動網站','2026.10','collab','三款 400mL 聯名限定包裝；抽獎活動網站設計（電腦版・手機版）','cover-01'),
  ('duroyal-arknights','明日方舟 × 杜老爺 冰甜入夏 活動網站','2026.06','collab','聯名抽獎活動網站設計（電腦版・手機版）：版面設計、活動辦法、虛寶說明、獎品介紹','cover-01'),
  ('arknights-katsuya','明日方舟 × 吉豚屋','2025.06','collab','菜單、包店、周邊設計','01'),
  ('azurlane-katsuya','碧藍航線 × 吉豚屋','2024','collab','海報、包店、周邊設計','01'),
@@ -26,7 +26,7 @@ P = [
  ('jp-app-shorts','日本市場 影音廣告','2023–2024','video','App 短影音（PayPayフリマ・minimo・Simeji・漫畫 App）、手遊 Coser 綠幕後製、肥鵝健身房網路影音廣告','01'),
 ]
 CAT = {'collab':'IP 餐飲聯名','game':'遊戲 KV・Banner','brand':'品牌','video':'影片'}
-LBL = [('lp','活動頁'),('cover','電腦版・手機版'),('poster-a3','A3 海報'),('a4-mission','A4 任務說明'),('acrylic-charm','壓克力吊飾'),('clear-card','透卡'),('paper-card','紙卡'),
+LBL = [('lp','活動頁'),('cover','電腦版・手機版'),('package','限定包裝'),('poster-a3','A3 海報'),('a4-mission','A4 任務說明'),('acrylic-charm','壓克力吊飾'),('clear-card','透卡'),('paper-card','紙卡'),
  ('backing-card','背卡'),('handheld-sign','手拿牌'),('message-board','螢幕留言板'),('message-wall','留言牆'),('staff-pass','工作證'),
  ('mic-sign','麥克風牌'),('table-standee','桌上立牌'),('number-tag','號碼牌'),('guitar-pick','吉他撥片'),('ja-front','日文版 正面'),
  ('ja-back','日文版 背面'),('ko-front','韓文版 正面'),('ko-back','韓文版 背面'),('zh-front','中文版 正面'),('zh-back','中文版 背面'),
